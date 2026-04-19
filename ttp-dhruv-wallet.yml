@@ -1,10 +1,10 @@
-- name: 'HACKTIFY: Setup Dhruv Wallet Lab'
+- name: 'HACKTIFY: Setup dhruv wallet Lab'
   id: 69d24dc7-6d18-5794-fdc0-dd9d0553e1d3
   description: >-
     A digital wallet application is running on port 8096. The platform
     allows users to log in and view their private wallet credentials. Begin
-    your assessment by exploring the application's directory structure —
-    some files may be accessible that were not intended to be public. Your
+    your assessment by exploring the application's directory structure, some
+    files may be accessible that were not intended to be public. Your
     objective is to authenticate as a specific user and retrieve their
     private wallet key.
   tactic: initial-access
@@ -17,16 +17,13 @@
     - name: sh
       platform: linux
       command: |
-        git clone https://github.com/hacktifytechnologies/dhruv-wallet /opt/hacktify/dhruv-wallet
-        cd /opt/hacktify/dhruv-wallet
-        chmod +x setup.sh
-        bash setup.sh -a
+        git clone https://github.com/hacktifytechnologies/dhruv-wallet /opt/hacktify/dhruv-wallet && cd /opt/hacktify/dhruv-wallet && docker compose pull && docker compose up -d && echo 'Lab deployment complete'
       code: null
       language: null
       build_target: null
       payloads: []
       uploads: []
-      timeout: 300
+      timeout: 600
       parsers: []
       cleanup: []
       variations: []
