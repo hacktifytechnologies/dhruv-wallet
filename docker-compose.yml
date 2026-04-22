@@ -1,6 +1,5 @@
 services:
   dhruv-wallet:
-    build: .
     image: hacktifytechnologies/dhruv-wallet:1.0
     container_name: dhruv-wallet
     ports:
